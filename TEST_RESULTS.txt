@@ -1,0 +1,21 @@
+test_ai_failure_fallback (test_engine.EngineTests.test_ai_failure_fallback) ... ok
+test_ai_roles (test_engine.EngineTests.test_ai_roles) ... ok
+test_backtest_lag_and_cost (test_engine.EngineTests.test_backtest_lag_and_cost) ... ok
+test_bad_input (test_engine.EngineTests.test_bad_input) ... ok
+test_csv_and_missing_fundamentals (test_engine.EngineTests.test_csv_and_missing_fundamentals) ... ok
+test_demo_and_routing (test_engine.EngineTests.test_demo_and_routing) ... ok
+test_flat_series (test_engine.EngineTests.test_flat_series) ... ok
+test_live_failure_no_fallback (test_engine.EngineTests.test_live_failure_no_fallback) ... ok
+test_relative_identical (test_engine.EngineTests.test_relative_identical) ... ok
+test_rising_and_falling (test_engine.EngineTests.test_rising_and_falling) ... ok
+test_scenario_order (test_engine.EngineTests.test_scenario_order) ... ok
+test_short_series (test_engine.EngineTests.test_short_series) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.174s
+
+OK
+
+HTTP smoke: asset and analysis routes returned 200; balanced and volatile routing passed.
+UI smoke: browser rendering and rerun with mocked HTTP passed; direct localhost navigation blocked by environment policy.
+Live market and actual model provider calls not tested.
